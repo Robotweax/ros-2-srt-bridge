@@ -1,6 +1,8 @@
-# ROS 2 SRT Bridge
+# ROS 2 Bridge for SRT
 
-A C++20 bridge SDK and ROS 2 Jazzy packages for typed IMU/joint-state telemetry and durable measurement-rate commands over Robotweax SRT.
+A C++20 bridge SDK and ROS 2 Jazzy packages for typed IMU/joint-state telemetry and durable measurement-rate commands over Robotweax Transport.
+
+Haivision created and open-sourced Secure Reliable Transport (SRT) and continues to maintain the protocol.
 
 SENSOR uses bounded, latest-sample queues with freshness checks. CONTROL uses a durable command journal, generation checks and query-first recovery. The included simulator applies measurement-rate changes; physical-device effects are outside the accepted scope.
 
@@ -22,7 +24,7 @@ Start with the [formal M3 decision](M3_ACCEPTANCE_DECISION.md), [scoped acceptan
 | `robotweax_srt_bridge` | ROS telemetry adapters and rate worker; also contains the separate DDS comparison executable |
 | `robotweax_srt_bridge_demo` | Synthetic sensor/rate simulator and retained scenario tooling |
 
-The full SDK/ROS path targets Linux amd64 with Ubuntu 24.04 and ROS 2 Jazzy. The dependency-free core can also be built separately, including on macOS arm64. The installed transport dependency is [Robotweax SRT](https://github.com/Robotweax/srt) at commit `52be7c86ee1f303cbb0c8718c364217e4dd97a36`, with the namespaced package and GCM API enabled.
+The full SDK/ROS path targets Linux amd64 with Ubuntu 24.04 and ROS 2 Jazzy. The dependency-free core can also be built separately, including on macOS arm64. The installed transport dependency is [Robotweax Transport](https://github.com/Robotweax/transport) at commit `52be7c86ee1f303cbb0c8718c364217e4dd97a36`, with the namespaced package and GCM API enabled.
 
 See [ARCHITECTURE.md](ARCHITECTURE.md) for route/type/QoS, freshness, command and lifecycle contracts.
 
@@ -59,12 +61,14 @@ Historical implementation chronology remains available in the [pre-publication R
 
 ## Maintainer and support
 
-Maintained by **Robotweax GmbH** — [info@robotweax.ai](mailto:info@robotweax.ai), the same public contact used by the [Robotweax SRT repository](https://github.com/Robotweax/srt/blob/532fd6fe7648546c50a5f49b50f791718ec08fb9/SECURITY.md).
+Maintained by **Robotweax GmbH** — [info@robotweax.ai](mailto:info@robotweax.ai), the same public contact used by the [Robotweax Transport repository](https://github.com/Robotweax/transport/blob/532fd6fe7648546c50a5f49b50f791718ec08fb9/SECURITY.md).
 
-Use [GitHub Issues](https://github.com/Robotweax/ros-2-srt-bridge/issues) for general questions and reproducible bugs. Email suspected security issues privately with the subject `ROS 2 SRT Bridge security report`; include the affected commit and a minimal reproducer, with secrets and confidential payloads removed. Do not put sensitive reports or credentials in public issues.
+Use [GitHub Issues](https://github.com/Robotweax/ros-2-srt-bridge/issues) for general questions and reproducible bugs. Email suspected security issues privately with the subject `ROS 2 Bridge for SRT security report`; include the affected commit and a minimal reproducer, with secrets and confidential payloads removed. Do not put sensitive reports or credentials in public issues.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for changes, verification and evidence preservation, and [THIRD_PARTY.md](THIRD_PARTY.md) for dependency licenses and distribution boundaries. The contribution guide preserves its pre-publication access notes as a hash-bound historical record. Source contributions now use a fork, or a same-repository branch if you have write access; its former private-status statements are superseded by this README. Public source availability does not authorize binary or image releases.
 
 ## License
 
 [MIT](LICENSE), copyright 2026 Robotweax GmbH and contributors. [Third-party dependencies](THIRD_PARTY.md) retain their respective licenses.
+
+SRT is a registered trademark of Haivision Systems Inc. [SRT Alliance trademark terms](https://srtalliance.org/membership-terms/).

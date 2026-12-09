@@ -1,4 +1,4 @@
-# Robotweax SRT: ROS-2-Brücke und Intrinsic-Core-Adapter
+# Robotweax Transport: ROS-2-Brücke und Intrinsic-Core-Adapter
 
 Datum: 2026-11-04 · Entwurf v0.1 · Status: M0 lokal qualifiziert, M1-Protokoll und native Sitzungen geprüft
 
@@ -14,7 +14,7 @@ Prüfstand dokumentieren [README.md](README.md) und die
 ## 1. Ziel und erster Anwendungsfall
 
 Zwei ROS-2-Systeme tauschen über eine beeinträchtigte IP-Verbindung ausgewählte
-kleine Sensornachrichten und bestätigte übergeordnete Aufträge aus. Robotweax SRT
+kleine Sensornachrichten und bestätigte übergeordnete Aufträge aus. Robotweax Transport
 liefert dafür zwei explizite Transportprofile:
 
 - **SENSOR:** aktuelle, voneinander unabhängige Samples; FEC ohne DATA-ARQ.
